@@ -375,4 +375,4 @@ predict_image(model, image_index=25, dataset=test_dataset)
 
 
 ## RESULT
-Include your result here
+Thus, a neural network image classification model was successfully trained and evaluated using transfer learning, accurately classifying test images and predicting classes on new sample data.
